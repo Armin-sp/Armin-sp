@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Armin 👋
 
-<!--
-**Armin-sp/Armin-sp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Automation process engineer working with **data**: machine learning, deep learning and operations research.
 
-Here are some ideas to get you started:
+## Featured projects
+| Project | What it is |
+|---|---|
+| [Traffic congestion prediction](https://github.com/Armin-sp/Analysing_Traffic_Congestion_using_ML_Algorithms) | Classifying congestion level with KNN, AdaBoost, Random Forest and XGBoost, with a leakage check and a time-only forecast |
+| [Deep learning projects](https://github.com/Armin-sp/deep-learning-projects) | CNN, multi-input regression, text CNN and LSTM/GRU, each compared with simple baselines |
+| [Closed-loop glass supply chain](https://github.com/Armin-sp/closed-loop-glass-supply-chain) | Exact bi-objective optimisation (cost vs CO₂) with AUGMECON2; journal version under review |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+Python · pandas · scikit-learn · XGBoost · TensorFlow/Keras · mathematical optimisation (MILP, CPLEX) · Jupyter
+
+## Currently learning
+Chatbots and retrieval-augmented generation (RAG), and building automated data workflows.
